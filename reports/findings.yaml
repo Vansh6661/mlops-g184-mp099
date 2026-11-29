@@ -57,6 +57,6 @@ monitoring:
     'Tehsil South': null
     'Tehsil West': null
   worst_served_group: null
-  mae_v1_on_check: null    # v1 on the last 30% of later.csv (by date)
-  mae_v2_on_check: null    # v2 on the same rows
-  decision: null           # promote or keep
+  mae_v1_on_check: 5.1620    # v1 on the last 30% of later.csv (by date)
+  mae_v2_on_check: 1.7941   # v2 on the same rows
+  decision: promote        # promote or keep
