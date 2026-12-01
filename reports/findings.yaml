@@ -45,13 +45,13 @@ tracking:
 
 monitoring:
   psi:                     # cleaned train.csv vs later.csv, 10 bins
-    rainfall_mm: null
-    fertilizer_kg: null
-    sowing_delay_days: null
-    irrigation_count: null
-    soil_ph: null
-    farm_acres: null
-  most_drifted_feature: null
+    rainfall_mm: 0.019709
+    fertilizer_kg: 0.039978
+    sowing_delay_days: 0.048902
+    irrigation_count: 0.068477
+    soil_ph: 0.042524
+    farm_acres: 6.713139
+  most_drifted_feature: farm_acres
   mae_by_group:            # v1 on later.csv, per value of tehsil
     'Tehsil North': null
     'Tehsil South': null
